@@ -19,13 +19,27 @@
 
 <h2 align="left">Open-Source Projects</h2>
 
+<h3 align="left">AI & Generative AI</h3>
+
+| Project | Description |
+|---------|-------------|
+| [ad-forge](https://github.com/cmenguy/ad-forge) | Automated generation of localized, brand-compliant ad creatives using generative AI (GPT-4o, DALL-E). Supports multi-aspect ratio output, persona-based targeting, legal compliance checking, and batch processing via CLI or Gradio web UI. |
+| [cmenguy.github.io](https://github.com/cmenguy/cmenguy.github.io) | Personal tech blog ([ai-terminal.net](https://ai-terminal.net/)) covering AI/ML engineering, LLMs, and deep learning. Built with Jekyll 4 using a custom terminal theme, KaTeX for math rendering, and deployed via GitHub Pages. |
+
+<h3 align="left">Optimization & Metaheuristics</h3>
+
+| Project | Description |
+|---------|-------------|
+| [griddle](https://github.com/cmenguy/griddle) | Optimizing grid connections using simulated annealing metaheuristics. |
+| [ndopt](https://github.com/cmenguy/ndopt) | Optimization on n-dimensional spaces using particle swarm algorithms. |
+
+<h3 align="left">Data Analytics & Monitoring</h3>
+
 | Project | Description |
 |---------|-------------|
 | [crime-analytics](https://github.com/cmenguy/crime-analytics) | Exploratory data analysis of crime patterns in Seattle and San Francisco. |
 | [cloudwatch-metrics](https://github.com/cmenguy/cloudwatch-metrics) | Integration library to publish Hadoop metrics to Amazon CloudWatch. |
-| [griddle](https://github.com/cmenguy/griddle) | Optimizing grid connections using simulated annealing metaheuristics. |
 | [hashtag-monitor](https://github.com/cmenguy/hashtag-monitor) | A Java-based subscribable real-time monitor of Twitter hashtags. |
-| [ndopt](https://github.com/cmenguy/ndopt) | Optimization on n-dimensional spaces using particle swarm algorithms. |
 
 ---
 
