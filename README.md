@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Charles</h1>
-<h3 align="center">Staff+ Machine Learning Engineer | AI Platforms, Big Data, Agentic Systems & Enterprise LLMs | 10+ patents in AI/ML/Data</h3>
+<h3 align="center">AI/ML Engineer | AI Platforms, Big Data, Agentic Systems & Enterprise LLMs | 10+ patents in AI/ML/Data</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=cmenguy&label=Profile%20views&color=0e75b6&style=flat" alt="cmenguy" /> </p>
 
